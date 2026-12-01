@@ -19,7 +19,8 @@ fights his way through the Devil's Neon, a dive bar whose regulars turn out to b
 | R | switch between fists and sword |
 | B | Halo transformation (when the meter is full) |
 
-The page is about 9 MB and loads three.js from a CDN. A desktop browser with a graphics card plays it best.
+Sound starts on your first key press or click (the speaker button, bottom right, mutes it). The page is about 9 MB and
+loads three.js from a CDN. A desktop browser with a graphics card plays it best.
 
 ## What's here
 
