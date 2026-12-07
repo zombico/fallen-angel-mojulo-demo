@@ -3459,8 +3459,7 @@
     "lead": 1.5,
     "steer": "orbit",
     "mouseLook": true,
-    "lockTrack": true,
-    "tall": true
+    "lockTrack": true
   },
   "events": {
     "hud": [
