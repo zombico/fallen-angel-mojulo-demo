@@ -1,0 +1,63 @@
+{
+  "kind": "game",
+  "title": "Fallen Angel",
+  "store": {
+    "slices": [
+      {
+        "name": "hero",
+        "kind": "character"
+      },
+      {
+        "name": "gear",
+        "kind": "inventory"
+      },
+      {
+        "name": "campaign",
+        "kind": "progression"
+      }
+    ]
+  },
+  "levels": [
+    {
+      "title": "The old town",
+      "ref": "sk_6qazjqw4gv-level-town-0"
+    },
+    {
+      "title": "The cathedral",
+      "ref": "sk_6qazjqw4gv-level-cathedral-0",
+      "gate": {
+        "completed": "sk_6qazjqw4gv-level-town-0"
+      }
+    }
+  ],
+  "music": {
+    "victory": "sk_6qazjqw4gv-cue-victory",
+    "defeat": "sk_6qazjqw4gv-cue-defeat",
+    "menu": "sk_6qazjqw4gv-cue-menu"
+  },
+  "theme": {
+    "bg": "#f7ede0",
+    "panel": "#fff9f2",
+    "line": "#acc1d3",
+    "ink": "#15212a",
+    "accent": "#4591e8",
+    "accent2": "#007082"
+  },
+  "shell": "play",
+  "ui": {
+    "theme": {
+      "name": "Fallen Angel's look",
+      "from": "console",
+      "tokens": {
+        "ink": "#15212a",
+        "panel": "#fff9f2",
+        "line": "#acc1d3",
+        "accent": "#4591e8",
+        "accent2": "#007082"
+      }
+    },
+    "immersive": true
+  },
+  "screen": "screen",
+  "contractVersion": 1
+}
