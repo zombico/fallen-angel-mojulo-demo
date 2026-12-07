@@ -201,7 +201,7 @@
       "pilotable": true,
       "rule": {
         "type": "platform",
-        "speed": 7,
+        "speed": 6.3,
         "walkSpeed": 1.6,
         "walkStride": 2,
         "turn": 2.6,
@@ -220,7 +220,7 @@
         "decel": 80,
         "faceRate": 31.4159,
         "stamina": true,
-        "boostSpeed": 9.5,
+        "boostSpeed": 8.55,
         "boostMax": 6,
         "boostRegen": 1.5,
         "overheatRegen": 1,
